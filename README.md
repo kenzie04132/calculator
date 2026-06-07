@@ -6,7 +6,7 @@ The software is an interactive, terminal-based command-line calculator. It's des
 
 My purpose for writing this software was to get hands-on experience in Erlang. I wanted to use language mechanics like tail recursion for handling application loops, case expressions for control flow, and input/output handling via Erlang's standard library.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/B_5n3-pvdsc)
 
 # Development Environment
 

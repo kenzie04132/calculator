@@ -14,7 +14,7 @@ start() ->
     io:format("~n===================================~n"),
     io:format("    Basic Calculator     ~n"),
     io:format("===================================~n"),
-    io:format("This calcultor can add, subtract, multiply, and divide. Enter one of these (or quit): add, sub, mul, div, quit~n~n"),
+    io:format("This calculator can add, subtract, multiply, and divide. Enter one of these (or quit): add, sub, mul, div, quit~n~n"),
     
     %% starts loop that'll ask for user input
     loop().
